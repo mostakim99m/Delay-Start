@@ -16,6 +16,7 @@ A Windows app that starts your chosen programs a few seconds after you sign in, 
 ## How to use
 
 1. Download **DelayStart-Setup-x.y.z.exe** from Releases and run it (no admin rights needed).
+   It runs on the .NET Framework 4.8 that is built into Windows 10/11, so there is nothing else to install.
    Windows SmartScreen may warn because the app is not code-signed: **More info › Run anyway**.
 2. Click **Add Entry**, pick the program and set the delay in seconds.
 3. Open **Settings** and turn on **Start with Windows** and **Run All at Windows Startup**.
@@ -29,9 +30,9 @@ Formerly called *Delayed Startup Manager*. Your entries carry over, and the old 
 
 - **On GitHub:** Actions › **Build Windows** › **Run workflow**. The Setup .exe and portable zip appear under the run's Artifacts and, with *Publish a Release* ticked, as a Release. Pushing a tag like `v2.2.1` does the same.
   The version comes from `<Version>` in `DelayStart/DelayStart.csproj`.
-- **On your PC:** install the .NET 8 SDK (`winget install Microsoft.DotNet.SDK.8`) and double-click `build.bat`. It runs the core tests and builds `dist\DelayStart\DelayStart.exe` (`build.bat selfcontained` for an exe that runs without .NET installed).
+- **On your PC:** install the .NET SDK (`winget install Microsoft.DotNet.SDK.8`) and double-click `build.bat`. It runs the core tests and builds `dist\DelayStart\DelayStart.exe`.
 
-Built with C# / .NET 8 (WinForms).
+Built with C# / .NET Framework 4.8 (WinForms).
 
 ## Privacy
 

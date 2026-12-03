@@ -5,7 +5,7 @@ SetCompressor /SOLID lzma
 
 !define APP      "Delay Start"
 !ifndef VERSION
-  !define VERSION "2.2.0"  ; the GitHub workflow passes /DVERSION=x.y.z
+  !define VERSION "2.2.1"  ; the GitHub workflow passes /DVERSION=x.y.z
 !endif
 !define EXE      "DelayStart.exe"
 !define SRC      "..\dist\app"
