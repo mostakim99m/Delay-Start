@@ -145,11 +145,13 @@ jobs:
           name: Delay Start ${{ steps.ver.outputs.version }}
           overwrite_files: true
           body: |
-            **DelayStart-Setup-${{ steps.ver.outputs.version }}.exe** - installer (no admin rights needed).
-            **DelayStart-Portable-${{ steps.ver.outputs.version }}.zip** - unzip anywhere and run `DelayStart\DelayStart.exe`.
+            Starts selected programs after you sign in to Windows, each after its own delay, so startup stays fast.
 
-            Runs on Windows 10/11 with the .NET Framework 4.8 that is already built in - nothing else to install.
-            Windows SmartScreen may warn because the app is not code-signed: *More info > Run anyway*.
+            - **DelayStart-Setup-${{ steps.ver.outputs.version }}.exe** — installer (no admin rights needed).
+            - **DelayStart-Portable-${{ steps.ver.outputs.version }}.zip** — unzip anywhere and run `DelayStart\DelayStart.exe`.
+
+            Runs on Windows 10/11 with the .NET Framework 4.8 that is already built in — nothing else to install.
+            Windows SmartScreen may warn because the app is not code-signed: *More info › Run anyway*.
           files: |
             dist/DelayStart-Setup-*.exe
             dist/DelayStart-Portable-*.zip
