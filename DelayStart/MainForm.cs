@@ -99,7 +99,7 @@ namespace DelayStart
 
     sealed class MainForm : DarkForm
     {
-        public const string Version = "2.2";
+        public const string Version = "2.3";
         public const string AutostartFlag = "--autostart";
         const string StartupName = "DelayStart";
         public const string OldStartupName = "DelayedStartupManager";   // name before the rename (also the Python app)
