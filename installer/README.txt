@@ -7,4 +7,4 @@ Settings are stored in %USERPROFILE%\.delayed_startup_manager.json, the same pla
 so you can switch between the two without losing anything.
 
 Windows SmartScreen may warn because the app is not code-signed: More info > Run anyway.
-Developed by Md Mostakim Alam
+Developed by Mostakim Alam
